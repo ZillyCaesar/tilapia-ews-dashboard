@@ -1,0 +1,9 @@
+streamlit
+ultralytics
+xgboost
+scikit-learn
+pandas
+numpy
+pillow
+opencv-python-headless
+joblib
